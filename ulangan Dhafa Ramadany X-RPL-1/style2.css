@@ -1,0 +1,95 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: linear-gradient(to right, #0ea561, #18e98b);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+h1 {
+    margin: 0;
+}
+
+nav {
+    background: linear-gradient(to right, #0ea561, #18e98b);
+    box-shadow: 0px 7px 10px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #0ea561, #18e98b);
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.5s ease;
+}
+
+nav ul li a:hover, 
+nav ul li a.active {
+    background-color: #b2d0c3;
+}
+
+.container {
+    max-width: 960px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.library {
+    text-align: center;
+}
+
+.library h2 {
+    color: #333;
+}
+
+.library p {
+    color: #666;
+}
+
+.pos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pos h2 {
+    color: #333;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.pos p {
+    color: #666;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: linear-gradient(to right, #0ea561, #18e98b);
+    color: #000;
+    text-align: center;
+    padding: 10px 0;
+}
